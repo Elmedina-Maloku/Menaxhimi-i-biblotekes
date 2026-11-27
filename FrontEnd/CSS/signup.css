@@ -40,22 +40,28 @@ img {
 .navbar a:hover {
   text-decoration: underline;
 }
-.search-btn {
-  background: transparent;
+.search-box {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.search-box input[type="search"] {
+  padding: 6px 10px;
   border: 1px solid white;
-  color: white;
-  padding: 6px 14px;
   border-radius: 6px;
-  cursor: pointer;
+  background-color: transparent;
+  color: white;
   font-family: inherit;
-  width: auto;
-  margin-top: 0;
+  font-size: 14px;
+  width: 160px;
 }
-
-.search-btn:hover {
-  background: rgba(255, 255, 255, 0.15);
+.search-box input[type="search"]::placeholder {
+  color: rgba(255, 255, 255, 0.75);
 }
-
+.search-box input[type="search"]:focus {
+  outline: none;
+  border-color: #ffd6e0;
+}
 main {
   display: flex;
   justify-content: center;
