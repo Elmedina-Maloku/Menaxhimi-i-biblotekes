@@ -40,6 +40,22 @@ img {
 .navbar a:hover {
   text-decoration: underline;
 }
+.search-btn {
+  background: transparent;
+  border: 1px solid white;
+  color: white;
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-family: inherit;
+  width: auto;
+  margin-top: 0;
+}
+
+.search-btn:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
 main {
   display: flex;
   justify-content: center;
