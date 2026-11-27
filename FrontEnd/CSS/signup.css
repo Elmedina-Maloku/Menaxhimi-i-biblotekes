@@ -1,0 +1,172 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  background-color: #fff0f5;
+}
+img {
+  max-width: 100%;
+}
+.libraria {
+  background: rgb(103, 10, 29);
+  padding: 10px;
+}
+
+.permbajtja {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: white;
+  font-size: 19px;
+}
+.navbar {
+  display: flex;
+  flex: 1;
+  justify-content: space-evenly;
+}
+.navbar a {
+  color: white;
+  text-decoration: none;
+  padding: 5px 10px;
+}
+.navbar a:hover {
+  text-decoration: underline;
+}
+main {
+  display: flex;
+  justify-content: center;
+  padding: 24px 12px;
+}
+.form-box {
+  width: 100%;
+  max-width: 480px;
+  background-color: white;
+  border-radius: 14px;
+  padding: 24px 20px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+.form-box h1 {
+  text-align: center;
+  color: rgb(103, 10, 29);
+  margin-bottom: 6px;
+}
+.form-box label {
+  display: block;
+  margin-top: 12px;
+  margin-bottom: 6px;
+}
+.form-box fieldset label {
+  display: inline-block;
+  margin-top: 0;
+  margin-right: 12px;
+}
+label[for="terms"] {
+  display: inline-block;
+}
+.fushe {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #d9c3c0;
+  border-radius: 8px;
+}
+.fushe:focus {
+  outline: 2px solid rgb(103, 10, 29);
+}
+textarea {
+  display: block;
+}
+select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #d9c3c0;
+  border-radius: 8px;
+  background-color: white;
+}
+select:focus {
+  outline: 2px solid rgb(103, 10, 29);
+}
+input[type="radio"],
+input[type="checkbox"] {
+  margin-right: 4px;
+}
+fieldset {
+  width: 100%;
+  margin-top: 12px;
+  padding: 12px;
+  border: 1px solid #d9c3c0;
+  border-radius: 8px;
+}
+legend {
+  color: rgb(103, 10, 29);
+  padding: 0 6px;
+}
+button {
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  background-color: rgb(103, 10, 29);
+  color: white;
+  border-radius: 8px;
+  border: none;
+}
+button:hover {
+  background-color: rgb(140, 20, 45);
+}
+button:active {
+  background-color: rgb(70, 5, 20);
+}
+.alt {
+  text-align: center;
+  margin-top: 16px;
+}
+.alt a {
+  color: rgb(103, 10, 29);
+  text-decoration: none;
+  margin-left: 5px;
+}
+.alt a:hover {
+  text-decoration: underline;
+}
+.fundi {
+  background-color: rgb(103, 10, 29);
+  color: white;
+  text-align: center;
+  padding: 16px;
+}
+@media (min-width: 768px) {
+  .permbajtja {
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 0;
+  }
+  .navbar {
+    gap: 24px;
+    margin-left: 20px;
+  }
+  main {
+    padding: 40px 16px;
+  }
+  .form-box {
+    padding: 32px;
+  }
+}
+@media (min-width: 1024px) {
+  .libraria {
+    padding: 10px 40px;
+  }
+  main {
+    padding: 60px 16px;
+  }
+  .form-box {
+    max-width: 560px;
+    padding: 40px;
+  }
+}
