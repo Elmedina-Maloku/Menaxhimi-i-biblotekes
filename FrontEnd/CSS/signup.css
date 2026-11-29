@@ -163,6 +163,15 @@ button:active {
   text-align: center;
   padding: 16px;
 }
+.fundi .socials {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 10px;
+}
+.fundi .socials img {
+  display: block;
+}
 @media (min-width: 768px) {
   .permbajtja {
     flex-direction: row;
