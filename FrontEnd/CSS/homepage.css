@@ -1,0 +1,261 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  background-color: #fff0f5;
+}
+img {
+  max-width: 100%;
+}
+.libraria {
+  background: rgb(103, 10, 29);
+  padding: 10px;
+}
+
+.permbajtja {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: white;
+  font-size: 19px;
+}
+.navbar {
+  display: flex;
+  flex: 1;
+  justify-content: space-evenly;
+}
+.navbar a {
+  color: white;
+  text-decoration: none;
+  padding: 5px 10px;
+}
+.navbar a:hover {
+  text-decoration: underline;
+}
+.search-box {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.search-box input[type="search"] {
+  padding: 6px 10px;
+  border: 1px solid white;
+  border-radius: 6px;
+  background-color: transparent;
+  color: white;
+  font-family: inherit;
+  font-size: 14px;
+  width: 160px;
+}
+.search-box input[type="search"]::placeholder {
+  color: rgba(255, 255, 255, 0.75);
+}
+.search-box input[type="search"]:focus {
+  outline: none;
+  border-color: #ffd6e0;
+}
+.hyrja {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 16px;
+  background-color: rgb(103, 10, 29);
+  background-image: linear-gradient(
+    135deg,
+    rgb(103, 10, 29),
+    rgba(103, 10, 29, 0.8)
+  );
+  color: white;
+}
+.rreshti {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+}
+.shigjeta {
+  display: inline-block;
+  padding: 8px 14px;
+  border: 1px solid white;
+  border-radius: 5px;
+  background-color: rgb(103, 10, 29);
+  color: white;
+}
+.shigjeta :hover {
+  background-color: white;
+  color: rgb(103, 10, 29);
+}
+.slide {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  width: 100%;
+  min-height: 320px;
+  padding: 24px 20px;
+  border-radius: 12px;
+  background-color: rgb(103, 10, 29);
+  background-image: url("../FOTOT/photo-1532012197267-da84d127e765\ \(1\).avif");
+  background-size: cover;
+  background-position: center;
+  color: white;
+}
+.permbajtja-slide {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background-color: rgba(231, 198, 204, 0.75);
+  text-align: left;
+  padding: 20px 24px;
+  border-radius: 12px;
+}
+.hyrja p {
+  padding: 0 16px;
+}
+.mireseardhje {
+  color: white;
+  font-weight: bold;
+}
+.hyrja h1 {
+  color: rgb(103, 10, 29);
+  padding: 0 16px;
+}
+.eksploro {
+  margin-top: 8px;
+}
+.eksploro a {
+  display: inline-block;
+  padding: 12px 24px;
+  background-color: rgb(103, 10, 29);
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+}
+.eksploro a:hover {
+  background-color: rgb(142, 23, 46);
+}
+.eksploro a:active {
+  background-color: #fff0f5;
+}
+.pikat {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 16px;
+}
+.pikat span {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border: 1px solid white;
+  border-radius: 50%;
+}
+.pikat span.aktive {
+  background-color: white;
+}
+.arsyeja {
+  padding: 32px 16px;
+}
+.arsyeja h2 {
+  text-align: center;
+  color: rgb(103, 10, 29);
+  margin-bottom: 24px;
+}
+.arsyeja ul {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.arsyeja li {
+  background-color: white;
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+.arsyeja li:hover {
+  box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2);
+}
+.arsyeja li img {
+  display: block;
+  margin: 0 auto 10px auto;
+}
+.arsyeja h3 {
+  color: rgb(103, 10, 29);
+  margin-bottom: 6px;
+}
+.fundi {
+  background-color: rgb(103, 10, 29);
+  color: white;
+  text-align: center;
+  padding: 16px;
+}
+.fundi .socials {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 10px;
+}
+.fundi .socials img {
+  display: block;
+}
+@media (min-width: 768px) {
+  .permbajtja {
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 0;
+  }
+  .navbar {
+    gap: 24px;
+    margin-left: 20px;
+  }
+  .hyrja {
+    padding: 20px 24px 36px 24px;
+  }
+  .rreshti {
+    flex-direction: row;
+  }
+  .slide {
+    flex-direction: row;
+    align-items: center;
+    gap: 24px;
+  }
+  .fotoja {
+    width: 45%;
+    margin-bottom: 0;
+  }
+  .permbajtja-slide {
+    flex: 1;
+  }
+  .arsyeja {
+    padding: 40px 16px;
+  }
+  .arsyeja ul {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+  .arsyeja li {
+    flex: 1 1 200px;
+  }
+}
+@media (min-width: 1024px) {
+  .libraria {
+    padding: 10px 40px;
+  }
+  .hyrja {
+    padding: 24px 40px 40px 40px;
+  }
+  .arsyeja ul {
+    margin: 0 auto;
+    max-width: 1100px;
+  }
+}
