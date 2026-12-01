@@ -40,30 +40,31 @@ img {
 .navbar a:hover {
   text-decoration: underline;
 }
-.search-box {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-}
-.search-box input[type="search"] {
-  padding: 6px 10px;
-  border: 1px solid white;
-  border-radius: 6px;
-  background-color: transparent;
-  color: white;
-  font-family: inherit;
-  font-size: 14px;
-  width: 160px;
-}
-.search-box input[type="search"]::placeholder {
-  color: rgba(255, 255, 255, 0.75);
-}
-.search-box input[type="search"]:focus {
-  outline: none;
-  border-color: #ffd6e0;
-}
 
 .fundi {
+  .search-box {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+  .search-box input[type="search"] {
+    padding: 6px 10px;
+    border: 1px solid white;
+    border-radius: 6px;
+    background-color: transparent;
+    color: white;
+    font-family: inherit;
+    font-size: 14px;
+    width: 160px;
+  }
+  .search-box input[type="search"]::placeholder {
+    color: rgba(255, 255, 255, 0.75);
+  }
+  .search-box input[type="search"]:focus {
+    outline: none;
+    border-color: #ffd6e0;
+  }
+
   background-color: rgb(103, 10, 29);
   color: white;
   text-align: center;

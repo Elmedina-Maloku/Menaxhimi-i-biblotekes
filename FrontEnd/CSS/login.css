@@ -59,32 +59,7 @@ img {
 .navbar a:hover {
   text-decoration: underline;
 }
-.search-box {
-  display: flex;
-  align-items: center;
-  gap: 6px;
-}
 
-.search-box input[type="search"] {
-  padding: 6px 10px;
-  border: 1px solid rgba(255, 255, 255, 0.75);
-  border-radius: 6px;
-  background-color: transparent;
-  color: white;
-  font-family: inherit;
-  font-size: 14px;
-  width: 160px;
-  outline: none;
-}
-
-.search-box input[type="search"]::placeholder {
-  color: rgba(255, 255, 255, 0.75);
-}
-
-.search-box input[type="search"]:focus {
-  border-color: white;
-  background-color: rgba(255, 255, 255, 0.12);
-}
 .login {
   background: #fff;
   width: 100%;
@@ -164,7 +139,7 @@ img {
   text-decoration: underline;
 }
 
-.login button[type="submit"] {
+.login button[type="button"] {
   height: 50px;
   background: var(--burgundy);
   color: white;
@@ -176,26 +151,14 @@ img {
   transition: background 0.2s;
 }
 
-.login button[type="submit"]:hover {
+.login button[type="button"]:hover {
   background: var(--burgundy-dark);
 }
-
-.google-btn {
-  margin-top: 10px;
-  height: 50px;
-  background: white;
-  border: 1px solid var(--border);
-  border-radius: 10px;
-  font-family: inherit;
-  font-size: 18px;
-  cursor: pointer;
-  transition: background 0.2s;
+.login form > a {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
 }
-
-.google-btn:hover {
-  background: var(--pink-bg);
-}
-
 .signup-text {
   text-align: center;
   margin-top: 16px;
