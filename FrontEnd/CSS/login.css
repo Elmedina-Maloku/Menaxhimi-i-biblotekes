@@ -139,7 +139,7 @@ img {
   text-decoration: underline;
 }
 
-.login button[type="button"] {
+.login button[type="submit"] {
   height: 50px;
   background: var(--burgundy);
   color: white;
@@ -151,7 +151,7 @@ img {
   transition: background 0.2s;
 }
 
-.login button[type="button"]:hover {
+.login button[type="submit"]:hover {
   background: var(--burgundy-dark);
 }
 .login form > a {
