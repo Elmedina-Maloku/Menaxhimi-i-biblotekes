@@ -130,15 +130,6 @@ img {
   margin: 0;
 }
 
-.forgot-link {
-  font-size: 18px;
-  color: var(--burgundy);
-}
-
-.forgot-link:hover {
-  text-decoration: underline;
-}
-
 .login button[type="submit"] {
   height: 50px;
   background: var(--burgundy);
@@ -179,6 +170,26 @@ img {
 .login a:focus-visible {
   outline: 2px solid var(--burgundy);
   outline-offset: 2px;
+}
+.password-box {
+  position: relative;
+  margin-bottom: 14px;
+}
+
+.password-box input {
+  width: 100%;
+  margin-bottom: 0;
+  padding-right: 52px;
+}
+
+#eyeicon {
+  position: absolute;
+  right: 18px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
 }
 
 .fundi {

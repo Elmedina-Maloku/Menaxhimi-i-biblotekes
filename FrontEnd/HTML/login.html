@@ -6,6 +6,7 @@
 
     <title>Maison of Books</title>
     <link rel="stylesheet" href="../CSS/login.css" />
+     <script src="../JAVASCRIPT/login.js" defer></script>
   </head>
   <body>
     <header class="libraria">
@@ -38,14 +39,13 @@
           placeholder="Enter your username"
         />
 
-        <label for="password">Password:</label>
-        <input
-          type="password"
-          id="password"
-          name="password"
-          required
-          placeholder="Enter your password"
-        />
+   <label for="password">Password:</label>
+<div class="password-box">
+  <input type="password" id="password" placeholder="Enter your password" />
+  <img src="../FOTOT/eye-slash.png" id="eyeicon" alt="Show or hide password" />
+</div>
+
+ </div>
 
         <div class="extra">
           <label class="remember-me">
@@ -76,6 +76,6 @@
         /></a>
       </div>
     </footer>
-    <script src="../JS/login.js"></script>
+
   </body>
 </html>
