@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Maison of Books</title>
     <link rel="stylesheet" href="../CSS/signup.css" />
+    <script src="../JAVASCRIPT/signup.js" defer></script>
   </head>
   <body>
     <header class="libraria">
@@ -53,25 +54,29 @@
           />
 
           <label for="password">Password:</label>
-          <input
-            type="password"
-            id="password"
-            name="password"
-            class="fushe"
-            placeholder="Enter password"
-            required
-          />
-
-          <label for="password">Re-enter your password:</label>
-          <input
-            type="password"
-            id="confirm-password"
-            name="confirm-password"
-            class="fushe"
-            placeholder="Confirm Password"
-            required
-          />
-
+          <div class="hideshow-password">
+            <input
+              type="password"
+              id="password"
+              name="password"
+              class="fushe"
+              placeholder="Enter password"
+              required
+            />
+            <img src="../FOTOT/eye-slash.png" id="eyeicon" alt="Show" />
+          </div>
+          <label for="confirmPassword">Re-enter your password:</label>
+          <div class="hideshow-password">
+            <input
+              type="password"
+              id="confirmPassword"
+              name="confirmPassword"
+              class="fushe"
+              placeholder="Confirm Password"
+              required
+            />
+            <img src="../FOTOT/eye-slash.png" id="eyeicon2" alt="Show" />
+          </div>
           <label for="birthday">Birthday:</label>
           <input
             type="date"

@@ -153,6 +153,7 @@ img {
   display: flex;
   flex-direction: column;
   gap: 20px;
+  list-style: none;
 }
 .arsyeja li {
   background-color: white;

@@ -80,6 +80,24 @@ label[for="terms"] {
 .fushe:focus {
   outline: 2px solid rgb(103, 10, 29);
 }
+.hideshow-password {
+  display: flex;
+  align-items: center;
+  border: 1px solid #d9c3c0;
+  border-radius: 8px;
+  padding-right: 12px;
+  background-color: white;
+}
+.hideshow-password .fushe {
+  flex: 1;
+  border: none;
+  outline: none;
+  min-width: 0;
+}
+.hideshow-password img {
+  width: 22px;
+  cursor: pointer;
+}
 textarea {
   display: block;
 }
