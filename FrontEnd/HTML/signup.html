@@ -11,20 +11,22 @@
     <header class="libraria">
       <div class="permbajtja">
         <div class="logo">
-          <img
-            src="../FOTOT/LA-Logo-libri-wiki.png"
-            alt="Libraria Logo"
-            height="50"
-            width="50"
-          />
-          <strong>Maison of Books</strong>
+          <a href="homepage.html">
+            <img
+              src="../FOTOT/LA-Logo-libri-wiki.png"
+              alt="Libraria Logo"
+              height="50"
+              width="50"
+            />
+            <strong>Maison of Books</strong>
+          </a>
         </div>
         <nav class="navbar">
-          <a href="">HomePage</a>
-          <a href="">Books</a>
+          <a href="homepage.html">HomePage</a>
+          <a href="books.html">Books</a>
           <a href="aboutUs.html">About Us</a>
-          <a href="login.html">Log in</a>
-          <a href="signup.html">Sign up</a>
+          <a href="login.html" class="btn-nav">Log In</a>
+          <a href="signup.html" class="btn-nav">Register</a>
         </nav>
       </div>
     </header>
@@ -32,7 +34,7 @@
     <main>
       <section class="form-box">
         <h1>Create Account</h1>
-        <form class="forma" action="" method="post">
+        <form class="forma" action="" id="signupForm" novalidate>
           <label for="username">Username:</label>
           <input
             type="text"
@@ -42,6 +44,7 @@
             placeholder="Choose a username"
             required
           />
+          <small class="gabim" id="gabim-username"></small>
 
           <label for="email">Email:</label>
           <input
@@ -52,7 +55,7 @@
             placeholder="example@gmail.com"
             required
           />
-
+          <small class="gabim" id="gabim-email"></small>
           <label for="password">Password:</label>
           <div class="hideshow-password">
             <input
@@ -65,6 +68,7 @@
             />
             <img src="../FOTOT/eye-slash.png" id="eyeicon" alt="Show" />
           </div>
+          <small class="gabim" id="gabim-password"></small>
           <label for="confirmPassword">Re-enter your password:</label>
           <div class="hideshow-password">
             <input
@@ -77,6 +81,7 @@
             />
             <img src="../FOTOT/eye-slash.png" id="eyeicon2" alt="Show" />
           </div>
+          <small class="gabim" id="gabim-confirm"></small>
           <label for="birthday">Birthday:</label>
           <input
             type="date"
@@ -85,6 +90,7 @@
             class="fushe"
             required
           />
+          <small class="gabim" id="gabim-birthday"></small>
           <fieldset>
             <legend>Gender:</legend>
             <input
@@ -98,6 +104,7 @@
 
             <input type="radio" id="male" name="gender" value="male" />
             <label for="male">Male</label>
+            <small class="gabim" id="gabim-gender"></small>
           </fieldset>
 
           <label for="city">City:</label>
@@ -107,6 +114,7 @@
             <option value="pz">Prizren</option>
             <option value="pd">Podujeve</option>
           </select>
+          <small class="gabim" id="gabim-city"></small>
           <fieldset>
             <legend>Choose your interests:</legend>
             <input
@@ -131,7 +139,7 @@
               name="interests"
               value="history"
             />
-            <label for="histori">History</label>
+            <label for="history">History</label>
 
             <input
               type="checkbox"
@@ -140,6 +148,7 @@
               value="mister"
             />
             <label for="mister">Mister</label>
+            <small class="gabim" id="gabim-interests"></small>
           </fieldset>
           <fieldset>
             <legend>Choose your role:</legend>
@@ -151,16 +160,8 @@
 
             <input type="radio" id="femije" name="role" value="femije" />
             <label for="femije">Child</label>
+            <small class="gabim" id="gabim-role"></small>
           </fieldset>
-          <label for="bio">Your other preferences:</label>
-          <textarea
-            id="bio"
-            name="bio"
-            class="fushe"
-            rows="3"
-            cols="30"
-            placeholder="Write your other preferences:"
-          ></textarea>
           <input
             type="checkbox"
             id="terms"
@@ -169,9 +170,9 @@
             required
           />
           <label for="terms">I accept the terms of use</label>
-          <a href="books.html">
-            <button type="button">Sign Up</button>
-          </a>
+          <small class="gabim" id="gabim-terms"></small>
+          <button type="submit">Sign Up</button>
+          <p id="sukses"></p>
         </form>
         <p class="login-text">
           Already have an account? <a href="login.html">Log in</a>

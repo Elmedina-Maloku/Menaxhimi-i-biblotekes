@@ -1,27 +1,33 @@
 <!doctype html>
-<html lang="sq">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <title>Maison of Books</title>
     <link rel="stylesheet" href="../CSS/login.css" />
-     <script src="../JAVASCRIPT/login.js" defer></script>
   </head>
   <body>
     <header class="libraria">
       <div class="permbajtja">
         <div class="logo">
-          <img src="../FOTOT/LA-Logo-libri-wiki.png" height="50" width="50" />
-          <strong>Maison of Books</strong>
+          <a href="homepage.html">
+            <img
+              src="../FOTOT/LA-Logo-libri-wiki.png"
+              alt="Libraria Logo"
+              height="50"
+              width="50"
+            />
+            <strong>Maison of Books</strong>
+          </a>
         </div>
 
         <nav class="navbar">
-          <a href="">HomePage</a>
-          <a href="">Books</a>
+          <a href="homepage.html">HomePage</a>
+          <a href="books.html">Books</a>
           <a href="aboutUs.html">About Us</a>
-          <a href="login.html">Log in</a>
-          <a href="signup.html">Sign up</a>
+          <a href="login.html" class="btn-nav">Log In</a>
+          <a href="signup.html" class="btn-nav">Register</a>
         </nav>
       </div>
     </header>
@@ -29,8 +35,8 @@
     <main class="login">
       <h1>Login</h1>
 
-      <form action="login" method="post">
-        <label for="username">Username:</label>
+      <form action="login" id="loginForm" novalidate>
+        <label for="username" id="emri">Username:</label>
         <input
           type="text"
           id="username"
@@ -38,27 +44,34 @@
           required
           placeholder="Enter your username"
         />
-
-   <label for="password">Password:</label>
-<div class="password-box">
-  <input type="password" id="password" placeholder="Enter your password" />
-  <img src="../FOTOT/eye-slash.png" id="eyeicon" alt="Show or hide password" />
-</div>
-
- </div>
-
+        <small class="gabim" id="gabim-username"></small>
+        <label for="password" id="fjalekalimi">Password:</label>
+        <div class="hideshow-password">
+          <input
+            type="password"
+            id="password"
+            name="password"
+            required
+            placeholder="Enter your password"
+          />
+          <img
+            src="../FOTOT/eye-slash.png"
+            id="eyeicon"
+            alt="Show or hide password"
+          />
+        </div>
+        <small class="gabim" id="gabim-password"></small>
         <div class="extra">
           <label class="remember-me">
             <input type="checkbox" name="remember" />
             Remember Me
           </label>
         </div>
-        <a href="books.html">
-          <button type="submit">Log In</button>
-        </a>
+        <button type="submit">Login</button>
         <p class="signup-text">
           Don't have an account? <a href="signup.html">Sign up</a>
         </p>
+        <p id="sukses"></p>
       </form>
     </main>
 
@@ -76,6 +89,6 @@
         /></a>
       </div>
     </footer>
-
+    <script src="../JAVASCRIPT/login.js" defer></script>
   </body>
 </html>

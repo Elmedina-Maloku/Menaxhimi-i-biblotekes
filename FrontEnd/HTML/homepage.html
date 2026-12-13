@@ -10,42 +10,51 @@
     <header class="libraria">
       <div class="permbajtja">
         <div class="logo">
-          <img
-            src="../FOTOT/LA-Logo-libri-wiki.png"
-            alt="Libraria Logo"
-            height="50"
-            width="50"
-          />
-          <strong>Maison of Books</strong>
+          <a href="homepage.html">
+            <img
+              src="../FOTOT/LA-Logo-libri-wiki.png"
+              alt="Libraria Logo"
+              height="50"
+              width="50"
+            />
+            <strong>Maison of Books</strong>
+          </a>
         </div>
         <nav class="navbar">
           <a href="homepage.html">HomePage</a>
           <a href="books.html">Books</a>
           <a href="aboutUs.html">About Us</a>
-          <a href="login.html">Log in</a>
-          <a href="signup.html">Sign up</a>
+          <a href="login.html" class="btn-nav">Log In</a>
+          <a href="signup.html" class="btn-nav">Register</a>
         </nav>
       </div>
     </header>
     <main>
       <section class="hyrja">
-        <div class="rreshti">
-          <button class="shigjeta" type="button">&#8249;</button>
-          <div class="slide">
-            <div class="permbajtja-slide">
-              <p class="mireseardhje">Welcome to Maison of Books</p>
-              <h1>Turn the Page. Start Something New.</h1>
-              <p>A library in your pocket, a story on every page.</p>
-              <p class="eksploro"><a href="books.html">Explore Books-></a></p>
-            </div>
+        <div class="slideshow">
+          <img
+            id="slide-foto"
+            src="../FOTOT/Librat-foto/foto1.avif"
+            alt="Foto"
+          />
+          <button class="shigjeta-majtas" id="para" type="button">
+            &#8249;
+          </button>
+          <button class="shigjeta-djathtas" id="pas" type="button">
+            &#8250;
+          </button>
+          <div class="permbajtja-slide">
+            <p class="mireseardhje" id="slide-mireseardhje">
+              Welcome to Maison of Books
+            </p>
+            <h1 id="slide-titulli">Turn the Page. Start Something New.</h1>
+            <p id="slide-teksti">
+              A library in your pocket, a story on every page.
+            </p>
+            <p class="eksploro"><a href="books.html">Explore Books</a></p>
           </div>
-          <button class="shigjeta" type="button">&#8250;</button>
         </div>
-        <div class="pikat">
-          <span class="aktive"></span>
-          <span></span>
-          <span></span>
-        </div>
+        <div id="pikat"></div>
       </section>
       <section class="arsyeja">
         <h2>Why Choose Us?</h2>
@@ -115,5 +124,6 @@
         /></a>
       </div>
     </footer>
+    <script src="../JAVASCRIPT/homepage.js"></script>
   </body>
 </html>

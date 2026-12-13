@@ -27,6 +27,13 @@ img {
   color: white;
   font-size: 19px;
 }
+.logo a {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: white;
+  text-decoration: none;
+}
 .navbar {
   display: flex;
   flex: 1;
@@ -143,10 +150,9 @@ button[onclick="learnMore()"] {
   background: #670a1d;
   color: white;
   border: none;
-  padding: 12px 28px;
-  border-radius: 10px;
-  font-family: inherit;
-  font-size: 18px;
+  padding: 8px 18px;
+  border-radius: 8px;
+  font-size: 15px;
   cursor: pointer;
   margin-top: 12px;
 }
@@ -184,12 +190,24 @@ button[onclick="learnMore()"]:hover {
 .fundi .socials img {
   display: block;
 }
+.navbar a.btn-nav {
+  background: #ffd6e0;
+  color: rgb(103, 10, 29);
+  padding: 8px 18px;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background 0.2s;
+}
 
+.navbar a.btn-nav:hover {
+  background: #f0d9de;
+  text-decoration: none;
+}
 @media (min-width: 768px) {
   .permbajtja {
     flex-direction: row;
     justify-content: space-between;
-    gap: 0;
+    gap: 35%;
   }
   .navbar {
     gap: 24px;
